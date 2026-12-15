@@ -1,0 +1,97 @@
+/* opshiy css */
+@import url(./var.css);
+
+:root {
+    /* colors */
+    --button-color:#B88E2F;
+    --red-color:#E97171;
+    --green-color:#2EC1AC;
+    --bg-color:#F4F5F7;
+    --bg2-color:#FFF3E3;
+    /* font-famli */
+    --inter-font: "Montserrat", sans-serif;
+}
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+}
+body {
+    font-family: var(--inter-font);
+}
+header,
+select,
+footer {
+    margin: 25px 0;
+}
+
+select {
+    border: none;
+    background-color: none;
+}
+
+button {
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(0.96);
+}
+ 
+.continer {
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.main-btn {
+    background-color: var(--button-color);
+    color: #fff;
+    padding: 25px 72px;
+}
+.main-btn:hover {
+    background-color: white;
+    color: #b88e2f;
+    border: 1px solid #b88e2f;  
+}
+.our-btn {
+    width: 245px;
+    height: 48px;
+    background-color: white;
+    color: #b88e2f;
+    border: 1px solid #b88e2f;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.our-btn:hover {
+    width: 245px;
+    height: 48px;
+    background-color: #b88e2f;
+    color: #fff;
+    border: 1px solid #b88e2f;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.no-black {
+    font-weight: 500;
+    font-style: Medium;
+    color: rgba(159, 159, 159, 1);
+}
+.range h1 {
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    color: #3a3a3a;
+    margin-bottom: 10px;
+}
+
+@media screen and (max-width: 900px) {
+    .continer {
+        padding: 0 30px;
+    }
+}
