@@ -1,13 +1,17 @@
 /* tiykargi css */
 /* header */
-* {
-    margin: 0;
-    padding: 0;
+
+#header {
+    position: sticky;
+    z-index: 99;
+    left: 0;
+    right: 0;
+    top: 0;
+    margin-top: 60px;
+    background-color: #fff;
 }
 
-
-
-.in-main-header {
+.in-main-header {   
     max-width: 1440px;
     width: 100%;
     display: flex;
@@ -76,7 +80,11 @@
     color: var(--button-color);
 }
 
+
+
 /* section 1*/
+
+
 
 .hero-s {
     width: 100%;
@@ -135,7 +143,13 @@
     animation: slideUp 1s ease 0.6s both;
 }
 
+
+
 /* section 2*/
+
+
+
+
 .browse-the {
     max-width: 1283px;
     width: 100%;
@@ -215,7 +229,12 @@
     color: #333333;
 }
 
+
+
 /* section 3 */
+
+
+
 
 .our-Products {
     max-width: 1200px;
@@ -388,6 +407,9 @@
 
 
 /* section 4 */
+
+
+
 .Beautiful-rooms-inspiration {
     display: flex;
     align-items: center;
@@ -464,7 +486,12 @@
     font-size: 3px;
 }
 
+
+
 /* section 5 */
+
+
+
 .range_one {
     font-weight: 600;
     font-size: 20px;
@@ -472,6 +499,7 @@
     color: rgba(97, 97, 97, 1);
     padding-top: 10px;
 }
+
 
 .collage {
     position: relative;
@@ -550,7 +578,12 @@
     height: 196px;
 }
 
+
+
 /*footer*/
+
+
+
 .foniro-footer-main {
     display: grid;
     align-items: center;
@@ -658,12 +691,14 @@
     align-items: center;
     gap: 40px;
 }
+
 .foniro-reverved {
     height: auto;
     min-height: 0;
     margin-bottom: 0;
     padding-bottom: 20px;
 }
+
 .foniro-reverved p {
     color: #000;
     font-weight: 400;
@@ -673,6 +708,12 @@
     padding-bottom: 0;
 
 }
+
+
+/* Responsive Design */
+
+
+
 
 @media screen and (max-width: 1024px) {
     .continer {
@@ -838,14 +879,25 @@
 }
 
 @media screen and (max-width: 480px) {
-    
+
     .continer {
-    width: 100%;
-    max-width: 100%;
-    padding: 0 12px;
-    box-sizing: border-box;
-}
-   .in-main-header {
+        width: 100%;
+        max-width: 100%;
+        padding: 0 12px;
+        box-sizing: border-box;
+    }
+    
+    .range-to-collage {
+        width: 100%;
+        max-width: 100%;
+        padding-left: 12px;
+        padding-right: 12px;
+        padding-top: 32px;
+        padding-bottom: 16px;
+        box-sizing: border-box;   
+    }
+
+    .in-main-header {
         width: 100%;
         max-width: 100%;
         padding-left: 12px;
@@ -855,55 +907,58 @@
         box-sizing: border-box;
     }
 
-.hero-s {
-    width: 100%;
-    max-width: 100%;
-    margin: 0;
-}
+    .hero-s {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+    }
 
-.card-img {
-    width: 100%;
-    height: 480px;
-    object-fit: cover;
-}
-.beautiful-rooms-text h1 {
-    font-size: 30px;
-}
-.beautiful-rooms-text p {
-    font-size: 14px;
-    margin: 0 20px;
-}
-.beautiful-rooms {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    gap: 150px;
-    width: 100%;
-    max-width: 100%;
-    padding-left: 16px;
-    padding-right: 16px;
-    box-sizing: border-box;
-}
+    .card-img {
+        width: 100%;
+        height: 480px;
+        object-fit: cover;
+    }
 
-.beautiful-rooms > div:not(.swiper) {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
+    .beautiful-rooms-text h1 {
+        font-size: 30px;
+    }
 
-.swiper {
-    width: 90%;
-    height: 420px;
-    margin-left: auto;
-    margin-right: auto;
-}
+    .beautiful-rooms-text p {
+        font-size: 14px;
+        margin: 0 20px;
+    }
 
-.swiper-slide img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
+    .beautiful-rooms {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 150px;
+        width: 100%;
+        max-width: 100%;
+        padding-left: 16px;
+        padding-right: 16px;
+        box-sizing: border-box;
+    }
+
+    .beautiful-rooms>div:not(.swiper) {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .swiper {
+        width: 90%;
+        height: 420px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .swiper-slide img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
 
     .our-cards {
         grid-template-columns: 285px;
@@ -912,6 +967,10 @@
 
     .range h1 {
         font-size: 30px;
+    }
+
+    .range-ff {
+        font-size: 10px;
     }
 
     .foniro-main {
@@ -962,6 +1021,12 @@
     }
 
 }
+
+
+
+/* Animatsiya */
+
+
 
 @keyframes slideUp {
     from {
